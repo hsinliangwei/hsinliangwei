@@ -1,18 +1,32 @@
-Hello ✨ I'm Liang Wei
-🎓 M.S. in Computer Science
+# Hello ✨ I'm Liang Wei
+
+🎓 M.S. in Computer Science  
 💻 Passionate about AI, Full-Stack Development, and Machine Learning
-🚀 Experience building AI-powered applications, data visualization systems, and software development tools
+
+🚀 Experience building AI-powered applications, data visualization systems, and software development tools  
 ✨ Interested in backend engineering, cloud computing, microservices, and intelligent systems
-Languages & Tools
-Programming Languages & Frameworks
-Python • Java • C • JavaScript • TypeScript • React • Node.js • Express • FastAPI • Spring Boot • SQL • MongoDB • Docker
-AI / Data Science
-Scikit-learn • Pandas • NumPy • Machine Learning • Data Analysis • Data Visualization
-Cloud & DevOps
-AWS • API Gateway • Docker • Git
-Featured Projects
-🤖 AI-Powered Coding Assistant
-🏙️ Urban Data Analysis & Visualization Platform
+
+---
+
+
+## 🚀 Featured Projects
+
+### 🤖 AI-Powered Software Development Assistant
+- Built an AI-powered coding assistant using Streamlit and Docker
+- Provided real-time bug detection and AI-generated code fixes
+- Designed prompt engineering workflows with high test accuracy
+
+### 🏙 Urban Data Analysis & Visualization Platform
+- Developed interactive dashboards for urban data analysis
+- Performed data cleaning, visualization, and statistical analysis
+- Built scalable backend APIs for data processing
+---
+
+## ☁️ Currently Learning
+- AWS Cloud & Solution Architecture
+- Microservices Architecture
+- LLM / AI Applications
+
 <!--
 **hsinliangwei/hsinliangwei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
